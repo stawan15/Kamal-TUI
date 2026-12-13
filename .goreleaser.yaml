@@ -45,12 +45,3 @@ changelog:
       - '^docs:'
       - '^test:'
 
-brews:
-  - repository:
-      owner: stawan15
-      name: homebrew-tap
-      token: "{{ .Env.HOMEBREW_TAP_GITHUB_TOKEN }}"
-    directory: Formula
-    homepage: "https://github.com/stawan15/kamal-tui"
-    description: "A Terminal UI for Kamal deployments"
-    license: "MIT"
