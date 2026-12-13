@@ -1,0 +1,12 @@
+image: golang:1.22
+
+stages:
+  - test
+
+test:
+  stage: test
+  script:
+    - go mod verify
+    - go build -v ./...
+    - go vet ./...
+    - go test -race -v ./...
